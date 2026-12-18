@@ -1,0 +1,1 @@
+{"resources":[{"resource":"https://api.example.com/status"},{"resource":"https://api.example.com/token/:address/balance"},{"resource":"https://api.example.com/swap/quote"}]}

@@ -1,0 +1,1 @@
+{"resources":[{"url":"https://api.example.com/status"},{"url":"https://api.example.com/chain/block/:blockNumber"},{"url":"https://api.example.com/price/:symbol"}]}
